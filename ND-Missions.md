@@ -4,7 +4,7 @@
 СХЕМА МОДА
 ![](https://github.com/AlPepino/Next-Days/raw/main/ND_Missions_scheme.png)
 
-ОСОБЕННОСТИ МОДА
+# ОСОБЕННОСТИ МОДА
 ***
 
 
