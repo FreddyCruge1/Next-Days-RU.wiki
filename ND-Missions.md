@@ -49,7 +49,7 @@
 * * Exports[A]
 * * MissionSystem[A]
 * * * [Missions](https://github.com/FreddyCruge1/Next-Days-RU/wiki/Missions-(Миссии)) [A]
-* * * [MissionsList.json](https://github.com/AlPepino/Next-Days/wiki/MissionsList.json) [M]
+* * * [MissionsList.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/MissionsList.json-(список-миссий)) [M]
 * * * [ProtectionBonuses.json](https://github.com/AlPepino/Next-Days/wiki/ProtectionBonuses.json) [A]
 * * * [NPCquests.json](https://github.com/AlPepino/Next-Days/wiki/NPCquests.json) [M]
 * * * [MissionsLootTable.json](https://github.com/AlPepino/Next-Days/wiki/MissionsLootTable.json) [M]
