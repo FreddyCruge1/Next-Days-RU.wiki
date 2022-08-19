@@ -1,0 +1,2 @@
+### PenalizedSkillAfterDeath
+число с плавающей запятой от 0 до 1, представляющее множитель EXP, когда игрок умер со страховкой жизни или включенным «SecureReachedSkill»: 1 [здесь](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Options.json-(РП-настройки))
