@@ -23,6 +23,6 @@
 
 [**ND-Role-Playing**](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND-Role-Playing)
 
-[**ND-Clans**](https://github.com/AlPepino/Next-Days/wiki/ND-Clans)
+[**ND-Clans**](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND-Clans-(Кланы))
 
-[**ND-Creatures**](https://github.com/AlPepino/Next-Days/wiki/ND-Creatures)
+[**ND-Creatures**](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND-Creatures)
