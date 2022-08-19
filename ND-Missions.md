@@ -43,10 +43,11 @@
 * информационная панель геймплея
 * информационная панель персонажа
 
+> Я добавил тег для каждой папки/файла в этой структуре, чтобы вы понимали, какая папка/файл создается автоматически [A], а какая вручную [M].
 
 * Next-Days [A]
-* * Экспорт[A]
-* * система миссии[A]
+* * Exports[A]
+* * MissionSystem[A]
 * * * [Missions](https://github.com/AlPepino/Next-Days/wiki/Missions) [A]
 * * * [MissionsList.json](https://github.com/AlPepino/Next-Days/wiki/MissionsList.json) [M]
 * * * [ProtectionBonuses.json](https://github.com/AlPepino/Next-Days/wiki/ProtectionBonuses.json) [A]
