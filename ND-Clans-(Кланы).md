@@ -19,7 +19,7 @@
 * Next-Days [A]
 * * Players [A]
 * * * Clans
-* * * 1. [99.json](https://github.com/AlPepino/Next-Days/wiki/99.json) [A]
+* * * * [99.json](https://github.com/AlPepino/Next-Days/wiki/99.json) [A]
 * * * [01234567890123456.json](https://github.com/AlPepino/Next-Days/wiki/01234567890123456.json) [A]
 * * [ND_2_Bases.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Bases.json) [A]
 * * [ND_2_Clans.json](https://github.com/AlPepino/Next-Days/wiki/ND_2_Clans.json) [A]
