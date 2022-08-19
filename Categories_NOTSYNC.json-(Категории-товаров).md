@@ -44,11 +44,13 @@
 * CoI = количество товаров в хранилище из TraderStock.json
 * Dis = скидка определяется уровнем репутации игрока. Он рассчитывается при условии, когда sellingRatioMin != 0
 > if (stockCap == 0)
+
 `BP = PoI * (1 - Dis) * количество * здоровье`
 
 `SP = PoI * (SellingRatioMin + Dis) * количество * здоровье`
 
 > if (stockCap > 0)
+
 `ЦЕНА = PoI - CoI * (((1 - BuingRatioMin) * PoI) / stockCap)`
 
 `BP = ЦЕНА * (1 - Dis) * количество * здоровье`
