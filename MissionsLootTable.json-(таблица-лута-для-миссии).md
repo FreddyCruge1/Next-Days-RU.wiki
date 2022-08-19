@@ -22,6 +22,7 @@
 
 ### items
 массив предметов в строке. Будет выбран случайный элемент. Например:
+
 `[`
   `["NVGoggles","KazuarOptic","StarlightOptic"],["NVGoggles"]`
 `]`
