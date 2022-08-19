@@ -1,3 +1,3 @@
-1. Этот файл конфигурации категорий товаров трейдеров Categories.json создается вручную. Он должен иметь ту же структуру, что и [Categories_NOTSYNC.json](https://github.com/AlPepino/Next-Days/wiki/Categories_NOTSYNC.json).
+1. Этот файл конфигурации категорий товаров трейдеров Categories.json создается вручную. Он должен иметь ту же структуру, что и [Categories_NOTSYNC.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/Categories_NOTSYNC.json-(Категории-товаров)).
 1. Он содержит все переопределенные вами категории. Избегайте отправки клиенту неизмененных категорий!
 1. Синхронизируется с клиентом!
