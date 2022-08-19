@@ -19,9 +19,9 @@
 * Namalsk
 * Banov
 
-Узнать больше об этом моде [здесь](https://github.com/AlPepino/Next-Days/wiki/ND-Missions).
+Узнать больше об этом моде [здесь](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND-Missions).
 
-[**ND-Role-Playing**](https://github.com/AlPepino/Next-Days/wiki/ND-Role-Playing)
+[**ND-Role-Playing**](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND-Role-Playing)
 
 [**ND-Clans**](https://github.com/AlPepino/Next-Days/wiki/ND-Clans)
 
