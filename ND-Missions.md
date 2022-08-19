@@ -67,7 +67,7 @@
 * * * * [PlayersBalance.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/PlayersBalance.json) [A]
 * * * PlayersID [A]
 * * * * [PlayersID.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/PlayersID.json-(ID-игрока)) [A]
-* * * [01234567890123456.json](https://github.com/AlPepino/Next-Days/wiki/01234567890123456.json) [A]
+* * * [01234567890123456.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/01234567890123456.json-(Файл-игрока)) [A]
 * * Resources [A]
 * * * Fuelstations[A]
 * * **  [12344.json](https://github.com/AlPepino/Next-Days/wiki/12344.json) [A]
