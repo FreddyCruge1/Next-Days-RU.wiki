@@ -17,17 +17,17 @@ className переопределенного элемента
 
 ***
 ## Пример этого файла:
-``[ ``
-   ``{ "type": "MVS_S10Respirator_Tan", ``
-     ``"biological": 1.0, ``
-     ``"chemical": 1.0, ``
-     ``"radiation": 1.0, ``
-     ``"hasdosimeter": 1 ``
-   ``}, ``
-   ``{ "type": "MVS_M50Respirator_OD", ``
-     ``"biological": 1.0, ``
-     ``"chemical": 1.0, ``
-     ``"radiation": 1.0, ``
-     ``"hasdosimeter": 1 ``
-   ``} ``
-``]``
+[
+   { "type": "MVS_S10Respirator_Tan",
+     "biological": 1.0,
+     "chemical": 1.0,
+     "radiation": 1.0,
+     "hasdosimeter": 1
+   },
+   { "type": "MVS_M50Respirator_OD",
+     "biological": 1.0,
+     "chemical": 1.0,
+     "radiation": 1.0,
+     "hasdosimeter": 1
+   } 
+]
