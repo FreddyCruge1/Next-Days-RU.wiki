@@ -10,8 +10,11 @@
 ### PenalizedSkillAfterDeath
 принимает массив с плавающей запятой с 2 ​​элементами. Первый элемент, представляет минимальный уровень для включения штрафа EXP. Второе число, представляет множитель EXP, когда игрок умер со страховкой жизни или с включенным `«SecureReachedSkill»`: 1 [здесь](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Options.json-(РП-настройки))
 _( например_
+
 **"PenalizedStaminaSkillAfterDeath": [**
+
         **0.0,**
+
         **0.85 **  --   _это означает, что игрок любого уровня, сохранит 85% прокачки после смерти, если SecureReachedSkill = 1_ [здесь](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Options.json-(РП-настройки)) )
 
 ### LevelMdf
