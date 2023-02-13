@@ -1,7 +1,7 @@
 ### DisableStaminaPerkWhenAiming
 значения 0/1, отключите/включите эту функцию. 1 означает отсутствие повышения выносливости при прицеливании.
 
-### PenalizedSkillAfterDeath
+### PenalizedStaminaSkillAfterDeath
 принимает массив с плавающей запятой с 2 ​​элементами. Первый элемент, представляет минимальный уровень для включения штрафа EXP. Второе число, представляет множитель EXP, когда игрок умер со страховкой жизни или с включенным `«SecureReachedSkill»`: 1 [здесь](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Options.json-(РП-настройки))
 
 ### LevelMdf
