@@ -57,3 +57,8 @@
 любое положительное действительное число.
 
 > Окончательное повреждение вещей = ( RADIATION - RadiationLimitDegradingAttachments ) ^ DamageToAttachmentsExponent * DamageToAttachmentsCoef.
+
+### FilterDamageRatio (0.09)
+### ImprovisedFilterDamageRatio (0.25)
+положительное действительное число от 0 до 1, опция настройки долговечности фильтра противогазной маски
+Приведенные выше значения являются значениями по умолчанию. Меньшее число означает более высокую выносливость.
