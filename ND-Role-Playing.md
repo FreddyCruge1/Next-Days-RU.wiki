@@ -25,6 +25,7 @@
 * * [ND_1_RP_Diseases.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Diseases.json-(Болезни)) [A]
 * * [ND_1_RP_Fatigue.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Fatigue.json-(Усталость-или-сон)) [A]
 * * [ND_1_RP_Interactions_Fees.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Interactions_Fees.json-(Взаимодействия-через-НПС)) [A]
+* * [ND_0_RP_players.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_0_RP_players.json-(Игроки)) [A]
 * * [ND_1_RP_Options.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Options.json-(РП-настройки)) [A]
 * * [ND_1_RP_Perks_ColdResistance.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Perks_ColdResistance.json-(Namalsk)) [A]
 * * [ND_1_RP_Perks_DayzSkills.json](https://github.com/FreddyCruge1/Next-Days-RU/wiki/ND_1_RP_Perks_DayzSkills.json) [A]
